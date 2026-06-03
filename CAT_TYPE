@@ -1,0 +1,17 @@
+"category","customer_segment","customers","avg_previous_purchases","avg_customer_value"
+"Outerwear","VIP",77,42.35,0.78
+"Accessories","VIP",314,41.30,0.78
+"Footwear","VIP",142,41.18,0.78
+"Clothing","VIP",442,41.00,0.77
+"Accessories","High Value",314,32.09,0.61
+"Outerwear","High Value",76,31.54,0.61
+"Clothing","High Value",424,30.96,0.61
+"Footwear","High Value",161,30.37,0.61
+"Outerwear","Emerging",71,20.56,0.49
+"Footwear","Emerging",150,19.63,0.48
+"Clothing","Emerging",420,19.22,0.48
+"Accessories","Emerging",334,18.63,0.48
+"Clothing","Low Value",451,9.87,0.32
+"Footwear","Low Value",146,9.82,0.32
+"Outerwear","Low Value",100,9.68,0.32
+"Accessories","Low Value",278,9.47,0.32

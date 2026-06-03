@@ -1,0 +1,337 @@
+"customer_segment","subscription_status","payment_method","frequency_of_purchases","customers","avg_loyalty","avg_customer_value"
+"VIP","Yes","Debit Card","Every 3 Months",10,44.80,0.84
+"VIP","Yes","Venmo","Quarterly",3,45.00,0.83
+"VIP","Yes","Cash","Annually",7,41.71,0.82
+"VIP","Yes","PayPal","Quarterly",7,45.86,0.82
+"VIP","Yes","Debit Card","Weekly",6,44.17,0.81
+"VIP","Yes","Bank Transfer","Bi-Weekly",4,42.50,0.81
+"VIP","Yes","PayPal","Monthly",10,41.10,0.81
+"VIP","Yes","PayPal","Bi-Weekly",6,40.83,0.80
+"VIP","Yes","Credit Card","Fortnightly",3,44.00,0.80
+"VIP","Yes","Venmo","Fortnightly",4,42.25,0.80
+"VIP","No","Credit Card","Weekly",21,42.00,0.80
+"VIP","Yes","Cash","Quarterly",6,40.67,0.80
+"VIP","No","Credit Card","Quarterly",11,41.91,0.80
+"VIP","No","Debit Card","Annually",19,41.21,0.80
+"VIP","Yes","Venmo","Weekly",7,44.86,0.79
+"VIP","No","Credit Card","Fortnightly",20,41.75,0.79
+"VIP","No","Venmo","Annually",17,40.29,0.79
+"VIP","Yes","Cash","Weekly",6,37.83,0.79
+"VIP","No","Bank Transfer","Annually",16,42.69,0.79
+"VIP","No","PayPal","Quarterly",27,41.26,0.79
+"VIP","Yes","Credit Card","Weekly",7,42.57,0.79
+"VIP","Yes","Venmo","Every 3 Months",8,42.75,0.79
+"VIP","No","PayPal","Weekly",12,41.42,0.79
+"VIP","No","PayPal","Fortnightly",14,36.86,0.79
+"VIP","No","Credit Card","Bi-Weekly",17,42.76,0.79
+"VIP","No","PayPal","Bi-Weekly",11,44.00,0.79
+"VIP","Yes","PayPal","Every 3 Months",6,42.17,0.79
+"VIP","No","Bank Transfer","Fortnightly",16,41.00,0.79
+"VIP","No","PayPal","Monthly",15,42.00,0.78
+"VIP","Yes","Debit Card","Annually",5,39.80,0.78
+"VIP","No","Venmo","Bi-Weekly",20,41.25,0.78
+"VIP","No","Credit Card","Monthly",22,40.95,0.78
+"VIP","No","Cash","Every 3 Months",20,43.40,0.78
+"VIP","No","Debit Card","Weekly",11,42.27,0.78
+"VIP","No","Credit Card","Every 3 Months",30,41.97,0.78
+"VIP","No","PayPal","Every 3 Months",18,41.56,0.78
+"VIP","Yes","Credit Card","Every 3 Months",8,39.38,0.78
+"VIP","Yes","Cash","Every 3 Months",7,44.29,0.78
+"VIP","No","Bank Transfer","Quarterly",19,41.89,0.78
+"VIP","No","Venmo","Weekly",9,44.11,0.78
+"VIP","No","Bank Transfer","Weekly",13,41.85,0.78
+"VIP","No","Bank Transfer","Bi-Weekly",14,41.07,0.78
+"VIP","No","Bank Transfer","Every 3 Months",11,42.36,0.78
+"VIP","No","Cash","Bi-Weekly",13,41.62,0.78
+"VIP","No","Debit Card","Bi-Weekly",18,41.33,0.78
+"VIP","Yes","Venmo","Bi-Weekly",6,43.17,0.78
+"VIP","No","Debit Card","Monthly",14,41.00,0.77
+"VIP","No","Venmo","Every 3 Months",16,41.81,0.77
+"VIP","No","Venmo","Monthly",17,40.53,0.77
+"VIP","No","Cash","Weekly",23,39.52,0.77
+"VIP","No","Debit Card","Quarterly",19,40.05,0.77
+"VIP","Yes","PayPal","Annually",4,43.50,0.77
+"VIP","Yes","Debit Card","Quarterly",11,39.36,0.77
+"VIP","Yes","Bank Transfer","Quarterly",6,39.17,0.77
+"VIP","Yes","Debit Card","Monthly",5,42.80,0.77
+"VIP","No","Bank Transfer","Monthly",10,39.60,0.77
+"VIP","Yes","Bank Transfer","Monthly",7,41.71,0.77
+"VIP","Yes","Bank Transfer","Fortnightly",4,44.00,0.77
+"VIP","No","Cash","Quarterly",26,42.92,0.77
+"VIP","No","Venmo","Fortnightly",19,41.74,0.77
+"VIP","Yes","Venmo","Monthly",5,44.00,0.76
+"VIP","Yes","Credit Card","Annually",7,43.29,0.76
+"VIP","Yes","Debit Card","Fortnightly",12,37.58,0.76
+"VIP","No","Venmo","Quarterly",16,39.69,0.76
+"VIP","No","Credit Card","Annually",11,43.09,0.76
+"VIP","No","Debit Card","Fortnightly",18,40.39,0.76
+"VIP","Yes","Debit Card","Bi-Weekly",6,38.50,0.76
+"VIP","Yes","Cash","Monthly",5,40.60,0.76
+"VIP","No","Cash","Monthly",13,39.46,0.76
+"VIP","Yes","PayPal","Fortnightly",8,39.38,0.76
+"VIP","Yes","Credit Card","Bi-Weekly",6,46.83,0.76
+"VIP","Yes","PayPal","Weekly",11,41.55,0.75
+"VIP","No","Cash","Annually",12,40.33,0.75
+"VIP","No","Debit Card","Every 3 Months",15,41.33,0.75
+"VIP","No","Cash","Fortnightly",15,39.73,0.75
+"VIP","Yes","Cash","Fortnightly",6,36.50,0.75
+"VIP","Yes","Credit Card","Monthly",6,35.67,0.74
+"VIP","No","PayPal","Annually",26,37.81,0.74
+"VIP","Yes","Cash","Bi-Weekly",8,43.50,0.74
+"VIP","Yes","Credit Card","Quarterly",5,38.60,0.74
+"VIP","Yes","Bank Transfer","Weekly",5,38.80,0.73
+"VIP","Yes","Venmo","Annually",9,38.00,0.73
+"VIP","Yes","Bank Transfer","Every 3 Months",6,37.33,0.73
+"VIP","Yes","Bank Transfer","Annually",3,36.00,0.72
+"High Value","Yes","Cash","Annually",1,20.00,0.65
+"High Value","Yes","Bank Transfer","Quarterly",5,31.40,0.64
+"High Value","Yes","Bank Transfer","Bi-Weekly",2,26.00,0.64
+"High Value","No","Debit Card","Fortnightly",12,34.25,0.63
+"High Value","Yes","Cash","Fortnightly",9,32.67,0.63
+"High Value","Yes","Cash","Weekly",9,34.22,0.63
+"High Value","Yes","Venmo","Quarterly",4,29.25,0.62
+"High Value","Yes","PayPal","Every 3 Months",3,31.33,0.62
+"High Value","No","Bank Transfer","Weekly",18,34.44,0.62
+"High Value","No","Cash","Annually",18,29.33,0.62
+"High Value","No","Cash","Every 3 Months",12,32.42,0.62
+"High Value","No","Cash","Quarterly",22,35.32,0.62
+"High Value","No","Debit Card","Every 3 Months",17,31.29,0.62
+"High Value","Yes","Cash","Quarterly",6,32.67,0.62
+"High Value","Yes","Venmo","Bi-Weekly",13,33.23,0.62
+"High Value","Yes","Credit Card","Annually",6,33.83,0.62
+"High Value","No","PayPal","Monthly",20,33.50,0.62
+"High Value","No","Bank Transfer","Monthly",11,31.27,0.62
+"High Value","Yes","Venmo","Weekly",5,24.20,0.62
+"High Value","Yes","Debit Card","Quarterly",8,34.63,0.62
+"High Value","Yes","Debit Card","Monthly",8,29.50,0.62
+"High Value","No","Credit Card","Quarterly",13,34.92,0.62
+"High Value","Yes","Venmo","Annually",7,31.71,0.61
+"High Value","No","Bank Transfer","Annually",18,31.39,0.61
+"High Value","Yes","Debit Card","Annually",8,34.13,0.61
+"High Value","No","Debit Card","Annually",15,32.27,0.61
+"High Value","Yes","Credit Card","Quarterly",6,29.83,0.61
+"High Value","No","Cash","Bi-Weekly",19,29.79,0.61
+"High Value","No","Credit Card","Fortnightly",16,33.19,0.61
+"High Value","No","PayPal","Quarterly",20,34.30,0.61
+"High Value","No","Cash","Fortnightly",19,32.95,0.61
+"High Value","No","PayPal","Bi-Weekly",21,32.81,0.61
+"High Value","No","Debit Card","Quarterly",12,28.08,0.61
+"High Value","No","Debit Card","Weekly",19,32.89,0.61
+"High Value","No","Venmo","Bi-Weekly",23,29.65,0.61
+"High Value","No","Venmo","Quarterly",18,31.33,0.61
+"High Value","No","Bank Transfer","Every 3 Months",14,31.00,0.61
+"High Value","No","Bank Transfer","Quarterly",25,32.72,0.61
+"High Value","Yes","Debit Card","Fortnightly",7,32.00,0.61
+"High Value","No","Bank Transfer","Bi-Weekly",15,30.27,0.61
+"High Value","No","Venmo","Annually",19,31.47,0.61
+"High Value","Yes","PayPal","Bi-Weekly",4,28.75,0.61
+"High Value","No","Credit Card","Annually",18,27.67,0.61
+"High Value","No","Cash","Weekly",14,27.57,0.61
+"High Value","Yes","Credit Card","Bi-Weekly",6,27.17,0.61
+"High Value","No","Credit Card","Every 3 Months",18,30.39,0.61
+"High Value","Yes","Cash","Every 3 Months",5,34.60,0.61
+"High Value","No","PayPal","Fortnightly",15,32.27,0.61
+"High Value","Yes","Debit Card","Weekly",5,32.40,0.61
+"High Value","Yes","PayPal","Quarterly",3,36.33,0.61
+"High Value","No","Credit Card","Monthly",27,31.07,0.61
+"High Value","No","Venmo","Monthly",20,30.05,0.61
+"High Value","Yes","Credit Card","Fortnightly",6,29.50,0.61
+"High Value","Yes","PayPal","Weekly",7,34.00,0.61
+"High Value","No","Credit Card","Weekly",19,30.11,0.61
+"High Value","Yes","PayPal","Fortnightly",10,31.70,0.61
+"High Value","Yes","Bank Transfer","Every 3 Months",8,32.13,0.60
+"High Value","Yes","Bank Transfer","Annually",4,30.25,0.60
+"High Value","No","Debit Card","Bi-Weekly",15,29.00,0.60
+"High Value","No","Cash","Monthly",18,34.56,0.60
+"High Value","No","Venmo","Weekly",16,33.06,0.60
+"High Value","Yes","Bank Transfer","Fortnightly",4,33.00,0.60
+"High Value","No","Venmo","Every 3 Months",11,26.36,0.60
+"High Value","No","Debit Card","Monthly",17,28.82,0.60
+"High Value","Yes","Credit Card","Weekly",10,31.10,0.60
+"High Value","No","PayPal","Every 3 Months",16,31.06,0.60
+"High Value","Yes","PayPal","Annually",11,29.55,0.60
+"High Value","No","PayPal","Annually",11,24.91,0.60
+"High Value","Yes","Venmo","Every 3 Months",9,29.33,0.60
+"High Value","Yes","Debit Card","Every 3 Months",6,21.83,0.60
+"High Value","No","PayPal","Weekly",19,33.21,0.60
+"High Value","No","Bank Transfer","Fortnightly",12,30.00,0.60
+"High Value","Yes","PayPal","Monthly",4,30.25,0.60
+"High Value","No","Venmo","Fortnightly",13,28.31,0.60
+"High Value","Yes","Debit Card","Bi-Weekly",10,35.40,0.59
+"High Value","Yes","Credit Card","Every 3 Months",10,26.00,0.59
+"High Value","No","Credit Card","Bi-Weekly",6,29.50,0.59
+"High Value","Yes","Bank Transfer","Weekly",7,32.71,0.59
+"High Value","Yes","Venmo","Fortnightly",6,32.83,0.59
+"High Value","Yes","Bank Transfer","Monthly",8,33.13,0.59
+"High Value","Yes","Cash","Bi-Weekly",8,27.63,0.59
+"High Value","Yes","Credit Card","Monthly",5,20.60,0.59
+"High Value","Yes","Cash","Monthly",5,33.00,0.58
+"High Value","Yes","Venmo","Monthly",6,31.67,0.58
+"Emerging","No","Debit Card","Quarterly",15,22.53,0.51
+"Emerging","Yes","PayPal","Every 3 Months",5,20.60,0.50
+"Emerging","Yes","PayPal","Monthly",6,21.50,0.50
+"Emerging","No","Cash","Annually",12,20.67,0.50
+"Emerging","No","PayPal","Quarterly",17,19.71,0.50
+"Emerging","Yes","Debit Card","Quarterly",6,23.00,0.50
+"Emerging","No","PayPal","Bi-Weekly",24,21.29,0.50
+"Emerging","Yes","Bank Transfer","Monthly",6,28.67,0.50
+"Emerging","Yes","Cash","Every 3 Months",7,24.00,0.50
+"Emerging","Yes","Cash","Quarterly",7,20.29,0.50
+"Emerging","No","Venmo","Quarterly",17,22.24,0.49
+"Emerging","No","Bank Transfer","Monthly",18,15.44,0.49
+"Emerging","Yes","Credit Card","Monthly",6,21.83,0.49
+"Emerging","Yes","Bank Transfer","Bi-Weekly",8,20.13,0.49
+"Emerging","Yes","Venmo","Monthly",8,20.50,0.49
+"Emerging","No","PayPal","Weekly",13,21.15,0.49
+"Emerging","No","PayPal","Annually",18,19.89,0.49
+"Emerging","Yes","Cash","Weekly",5,18.20,0.49
+"Emerging","No","Credit Card","Monthly",20,21.00,0.49
+"Emerging","Yes","Cash","Annually",6,19.00,0.49
+"Emerging","Yes","Bank Transfer","Every 3 Months",4,16.25,0.49
+"Emerging","Yes","Venmo","Quarterly",6,26.00,0.49
+"Emerging","No","Debit Card","Every 3 Months",14,18.64,0.49
+"Emerging","No","Bank Transfer","Weekly",18,19.83,0.49
+"Emerging","No","Credit Card","Quarterly",13,23.77,0.49
+"Emerging","No","Bank Transfer","Fortnightly",17,18.47,0.49
+"Emerging","Yes","Venmo","Weekly",6,24.33,0.49
+"Emerging","No","Credit Card","Every 3 Months",21,17.71,0.49
+"Emerging","Yes","PayPal","Bi-Weekly",3,24.00,0.49
+"Emerging","No","Debit Card","Bi-Weekly",14,15.50,0.49
+"Emerging","Yes","Bank Transfer","Fortnightly",6,23.50,0.49
+"Emerging","No","Credit Card","Weekly",14,22.93,0.49
+"Emerging","No","Bank Transfer","Every 3 Months",17,18.59,0.49
+"Emerging","No","Venmo","Bi-Weekly",13,13.92,0.48
+"Emerging","No","Debit Card","Annually",18,16.28,0.48
+"Emerging","No","Credit Card","Annually",28,17.96,0.48
+"Emerging","Yes","PayPal","Fortnightly",8,21.50,0.48
+"Emerging","Yes","Bank Transfer","Annually",8,17.50,0.48
+"Emerging","No","Debit Card","Weekly",8,16.13,0.48
+"Emerging","No","PayPal","Every 3 Months",21,18.10,0.48
+"Emerging","No","Credit Card","Bi-Weekly",12,17.00,0.48
+"Emerging","No","Credit Card","Fortnightly",19,20.11,0.48
+"Emerging","Yes","Cash","Fortnightly",6,19.00,0.48
+"Emerging","No","Cash","Quarterly",17,18.06,0.48
+"Emerging","No","Venmo","Fortnightly",10,20.60,0.48
+"Emerging","Yes","Debit Card","Weekly",7,12.86,0.48
+"Emerging","No","Cash","Monthly",22,20.68,0.48
+"Emerging","Yes","Venmo","Bi-Weekly",5,24.60,0.48
+"Emerging","Yes","PayPal","Annually",9,23.00,0.48
+"Emerging","Yes","Cash","Bi-Weekly",5,24.00,0.48
+"Emerging","No","Bank Transfer","Quarterly",24,20.00,0.48
+"Emerging","No","Cash","Weekly",18,16.33,0.48
+"Emerging","Yes","Debit Card","Every 3 Months",5,20.40,0.48
+"Emerging","Yes","Bank Transfer","Weekly",3,18.67,0.48
+"Emerging","Yes","Credit Card","Weekly",9,20.78,0.48
+"Emerging","Yes","Credit Card","Every 3 Months",5,20.60,0.48
+"Emerging","Yes","PayPal","Weekly",4,23.25,0.48
+"Emerging","No","Bank Transfer","Bi-Weekly",15,13.53,0.48
+"Emerging","No","Venmo","Annually",15,16.87,0.48
+"Emerging","No","Debit Card","Fortnightly",21,20.67,0.48
+"Emerging","Yes","Credit Card","Bi-Weekly",6,19.17,0.48
+"Emerging","No","Venmo","Monthly",15,15.00,0.48
+"Emerging","No","Debit Card","Monthly",13,18.77,0.48
+"Emerging","No","Venmo","Weekly",16,20.44,0.48
+"Emerging","Yes","Debit Card","Bi-Weekly",7,14.14,0.48
+"Emerging","No","Cash","Every 3 Months",19,16.58,0.48
+"Emerging","No","Cash","Bi-Weekly",18,17.83,0.47
+"Emerging","Yes","Cash","Monthly",11,15.73,0.47
+"Emerging","Yes","Debit Card","Fortnightly",5,19.00,0.47
+"Emerging","No","Venmo","Every 3 Months",19,20.32,0.47
+"Emerging","Yes","Venmo","Annually",11,18.64,0.47
+"Emerging","Yes","Debit Card","Annually",8,20.88,0.47
+"Emerging","No","PayPal","Fortnightly",17,17.76,0.47
+"Emerging","Yes","Venmo","Every 3 Months",8,14.13,0.47
+"Emerging","No","Cash","Fortnightly",13,19.38,0.47
+"Emerging","Yes","Venmo","Fortnightly",8,23.88,0.47
+"Emerging","Yes","Debit Card","Monthly",5,18.40,0.47
+"Emerging","No","Bank Transfer","Annually",19,20.32,0.47
+"Emerging","Yes","PayPal","Quarterly",9,18.78,0.47
+"Emerging","No","PayPal","Monthly",14,15.86,0.46
+"Emerging","Yes","Credit Card","Fortnightly",7,24.57,0.46
+"Emerging","Yes","Credit Card","Quarterly",4,14.75,0.45
+"Emerging","Yes","Credit Card","Annually",8,15.13,0.45
+"Emerging","Yes","Bank Transfer","Quarterly",3,12.33,0.44
+"Low Value","Yes","Cash","Bi-Weekly",3,7.00,0.36
+"Low Value","Yes","Venmo","Fortnightly",5,12.00,0.36
+"Low Value","Yes","Credit Card","Monthly",8,12.75,0.36
+"Low Value","Yes","Debit Card","Monthly",4,15.75,0.36
+"Low Value","No","Credit Card","Bi-Weekly",22,9.95,0.35
+"Low Value","No","Cash","Bi-Weekly",24,13.13,0.35
+"Low Value","No","Debit Card","Quarterly",15,7.07,0.35
+"Low Value","Yes","PayPal","Monthly",7,6.71,0.35
+"Low Value","Yes","Venmo","Weekly",4,13.00,0.35
+"Low Value","Yes","Venmo","Every 3 Months",3,13.33,0.35
+"Low Value","Yes","Cash","Quarterly",4,16.00,0.34
+"Low Value","Yes","Cash","Monthly",5,8.00,0.34
+"Low Value","Yes","Credit Card","Weekly",6,14.33,0.34
+"Low Value","No","Venmo","Monthly",17,13.06,0.34
+"Low Value","Yes","Bank Transfer","Quarterly",8,8.75,0.34
+"Low Value","No","Debit Card","Every 3 Months",21,9.67,0.34
+"Low Value","Yes","Bank Transfer","Every 3 Months",8,13.38,0.34
+"Low Value","Yes","Debit Card","Annually",7,12.86,0.34
+"Low Value","No","Cash","Every 3 Months",18,12.56,0.34
+"Low Value","No","Debit Card","Weekly",16,10.25,0.34
+"Low Value","Yes","Credit Card","Annually",4,9.25,0.33
+"Low Value","No","Debit Card","Bi-Weekly",21,9.38,0.33
+"Low Value","Yes","Credit Card","Bi-Weekly",4,8.50,0.33
+"Low Value","Yes","Bank Transfer","Bi-Weekly",6,4.83,0.33
+"Low Value","Yes","Debit Card","Quarterly",8,8.75,0.33
+"Low Value","Yes","Cash","Annually",6,7.17,0.33
+"Low Value","No","Bank Transfer","Quarterly",19,10.68,0.33
+"Low Value","No","Venmo","Fortnightly",20,8.45,0.33
+"Low Value","No","PayPal","Annually",17,9.24,0.33
+"Low Value","Yes","Debit Card","Fortnightly",6,7.00,0.33
+"Low Value","No","Debit Card","Fortnightly",14,9.86,0.33
+"Low Value","No","PayPal","Monthly",21,10.29,0.33
+"Low Value","No","Cash","Quarterly",16,9.56,0.33
+"Low Value","No","Debit Card","Annually",21,12.95,0.33
+"Low Value","No","Bank Transfer","Monthly",14,9.43,0.33
+"Low Value","No","Bank Transfer","Every 3 Months",17,8.24,0.33
+"Low Value","Yes","Cash","Weekly",6,6.67,0.33
+"Low Value","Yes","PayPal","Weekly",9,12.33,0.33
+"Low Value","No","Cash","Annually",20,7.90,0.33
+"Low Value","Yes","Debit Card","Weekly",5,11.40,0.33
+"Low Value","Yes","Bank Transfer","Annually",5,10.40,0.33
+"Low Value","No","Bank Transfer","Fortnightly",19,9.79,0.33
+"Low Value","No","Bank Transfer","Weekly",12,12.00,0.32
+"Low Value","No","Bank Transfer","Bi-Weekly",24,9.92,0.32
+"Low Value","No","Cash","Monthly",19,9.42,0.32
+"Low Value","No","Credit Card","Every 3 Months",15,11.20,0.32
+"Low Value","No","PayPal","Weekly",19,8.47,0.32
+"Low Value","No","Venmo","Weekly",16,8.75,0.32
+"Low Value","Yes","Credit Card","Quarterly",7,6.71,0.32
+"Low Value","Yes","Credit Card","Every 3 Months",8,11.75,0.32
+"Low Value","Yes","Venmo","Bi-Weekly",5,9.80,0.32
+"Low Value","Yes","Bank Transfer","Weekly",8,7.25,0.32
+"Low Value","No","Credit Card","Annually",18,10.17,0.32
+"Low Value","No","Debit Card","Monthly",14,11.07,0.31
+"Low Value","No","Cash","Weekly",20,8.35,0.31
+"Low Value","Yes","PayPal","Annually",7,10.29,0.31
+"Low Value","No","Venmo","Every 3 Months",24,8.21,0.31
+"Low Value","No","PayPal","Fortnightly",16,10.88,0.31
+"Low Value","No","Credit Card","Weekly",18,9.11,0.31
+"Low Value","No","Credit Card","Monthly",13,8.23,0.31
+"Low Value","No","Credit Card","Fortnightly",17,6.35,0.31
+"Low Value","No","Cash","Fortnightly",17,8.53,0.31
+"Low Value","Yes","Cash","Fortnightly",8,8.25,0.31
+"Low Value","Yes","Debit Card","Bi-Weekly",6,11.50,0.31
+"Low Value","Yes","Venmo","Annually",9,11.89,0.31
+"Low Value","No","Venmo","Annually",16,10.06,0.31
+"Low Value","Yes","Venmo","Monthly",3,16.00,0.30
+"Low Value","No","PayPal","Quarterly",13,10.38,0.30
+"Low Value","Yes","Cash","Every 3 Months",6,8.00,0.30
+"Low Value","Yes","PayPal","Bi-Weekly",3,9.00,0.30
+"Low Value","No","Bank Transfer","Annually",10,10.10,0.30
+"Low Value","Yes","Bank Transfer","Fortnightly",5,9.20,0.30
+"Low Value","Yes","Venmo","Quarterly",1,18.00,0.30
+"Low Value","Yes","PayPal","Every 3 Months",5,10.40,0.30
+"Low Value","No","Venmo","Quarterly",16,10.88,0.30
+"Low Value","No","Venmo","Bi-Weekly",12,9.92,0.30
+"Low Value","Yes","Bank Transfer","Monthly",6,10.00,0.30
+"Low Value","No","Credit Card","Quarterly",13,6.46,0.29
+"Low Value","Yes","PayPal","Quarterly",7,4.57,0.29
+"Low Value","Yes","Credit Card","Fortnightly",6,8.17,0.29
+"Low Value","No","PayPal","Every 3 Months",26,7.00,0.29
+"Low Value","No","PayPal","Bi-Weekly",16,9.06,0.29
+"Low Value","Yes","PayPal","Fortnightly",4,8.25,0.28
+"Low Value","Yes","Debit Card","Every 3 Months",4,11.50,0.28
